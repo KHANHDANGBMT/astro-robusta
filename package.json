@@ -1,0 +1,24 @@
+{
+  "name": "astro-robusta",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Robusta: a free, bilingual (Vietnamese/English) Astro theme for coffee shops and caf\u00e9s. Made by Mohy.",
+  "license": "MIT",
+  "author": "Mohy (https://mohy.io.vn/)",
+  "homepage": "https://mohy.io.vn/",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^5.3.1",
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "astro": "^6.0.8"
+  },
+  "packageManager": "pnpm@12.3.4"
+}

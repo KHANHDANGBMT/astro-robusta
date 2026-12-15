@@ -1,0 +1,57 @@
+---
+import PriceList from './PriceList.astro';
+import { copy, type Locale } from '../data/site';
+import { menu } from '../data/menu';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = copy[locale];
+---
+
+<section class="menu-page">
+  <div class="wrap">
+    <header class="head">
+      <h1 class="section-title">{t.menuTitle}</h1>
+      <p>{t.menuLead}</p>
+    </header>
+    <div class="sections">
+      {
+        menu.map((s) => (
+          <div class="menu-section">
+            <h2>{s.title[locale]}</h2>
+            <PriceList items={s.items} locale={locale} />
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  .head {
+    max-width: 40rem;
+    margin-bottom: 3rem;
+  }
+  .head p {
+    margin-top: 1rem;
+    color: var(--muted);
+  }
+  .sections {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem clamp(2rem, 6vw, 5rem);
+  }
+  .menu-section h2 {
+    font-size: 1.6rem;
+    color: var(--roast);
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--espresso);
+  }
+  @media (max-width: 760px) {
+    .sections {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

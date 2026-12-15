@@ -1,0 +1,26 @@
+---
+import type { MenuItem } from '../data/menu';
+import { copy, type Locale } from '../data/site';
+
+interface Props {
+  items: MenuItem[];
+  locale: Locale;
+}
+const { items, locale } = Astro.props;
+const t = copy[locale];
+---
+
+<ul class="price-list">
+  {
+    items.map((item) => (
+      <li>
+        <div class="price-row">
+          <span class="name">{item.name[locale]}</span>
+          <span class="dots" aria-hidden="true" />
+          <span class="price">{t.currency(item.price)}</span>
+        </div>
+        {item.note && <p class="note">{item.note[locale]}</p>}
+      </li>
+    ))
+  }
+</ul>

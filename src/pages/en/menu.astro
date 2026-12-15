@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro';
+import MenuPage from '../../components/MenuPage.astro';
+import { site, copy } from '../../data/site';
+const t = copy.en;
+---
+
+<Base locale="en" path="menu/" title={`${t.menuTitle} · ${site.name}`} description={t.menuLead}>
+  <MenuPage locale="en" />
+</Base>

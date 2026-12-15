@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import Home from '../components/Home.astro';
+import { site, copy } from '../data/site';
+const t = copy.vi;
+---
+
+<Base locale="vi" title={`${site.name} · ${t.heroTitle}`} description={t.heroLead}>
+  <Home locale="vi" />
+</Base>
