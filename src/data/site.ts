@@ -7,8 +7,8 @@ export const locales: Locale[] = ['vi', 'en'];
 
 export const site = {
   name: 'Nhà Phin',
-  phone: '0900000000',
-  phoneDisplay: '0900 000 000',
+  phone: '0000000000',
+  phoneDisplay: '0000 000 000',
   /** Zalo, Messenger or any booking link. Leave empty to use the phone number. */
   bookingUrl: '',
   email: 'hello@example.com',
